@@ -1,0 +1,4 @@
+interface:
+  display_name: "鲸研 · 测试大纲审查"
+  short_description: "对照任务书核查测试大纲，生成带出处和沟通建议的中文审查报告"
+  default_prompt: "请用 $pi-test-review 对照所附任务书审查测试大纲，生成给项目经理人看的 Markdown 报告。"
